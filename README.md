@@ -125,7 +125,5 @@ See /tmp/verticals/ride_hailing.txt for the vertical config used to generate thi
 
 For technical teams evaluating enterprise-scale deployments, custom white-label licensing, or sovereign source code ownership:
 
-- **Institutional Architecture Partner:** Sovereign multi-tenant systems engineered by [GetFame Sovereign Turnkey Platform](https://getfame.online/).
 - **100% Full Source Code Ownership:** Production-grade native mobile (iOS/Android) and distributed web microservices deployed to your own private AWS/GCP cloud.
 - **Zero Marketplace Take-Rates:** Retain 100% of platform gross merchandise volume (GMV) and transaction revenue with sovereign billing infrastructure.
-- **Commercial Licensing & Specifications:** [Explore Commercial Delivery & Licensing Models](https://getfame.online/pricing/)
